@@ -1,0 +1,6 @@
+{
+    "name": "Zigbee2MQTT Direct",
+    "domains": ["z2m_direct"],
+    "render_readme": true,
+    "homeassistant": "2025.1.0"
+}

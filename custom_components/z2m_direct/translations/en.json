@@ -1,0 +1,23 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "Zigbee2MQTT Direct",
+                "description": "Connect Home Assistant to the Zigbee2MQTT Direct API.",
+                "data": {
+                    "name": "Name",
+                    "host": "Host",
+                    "port": "Port",
+                    "path": "WebSocket path",
+                    "token": "Access token"
+                }
+            }
+        },
+        "error": {
+            "cannot_connect": "Failed to connect"
+        },
+        "abort": {
+            "already_configured": "This Zigbee2MQTT Direct gateway is already configured"
+        }
+    }
+}
